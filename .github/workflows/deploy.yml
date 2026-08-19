@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      BASE_PATH: /Cognition-Trainer-Stable/
+      BASE_PATH: /Cognitive-Trainer-Stable/
       PORT: 4173
 
     steps:
